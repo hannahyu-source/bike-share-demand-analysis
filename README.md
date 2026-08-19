@@ -30,7 +30,7 @@ UCI Bike Sharing Dataset(`day.csv`, 2011~2012년 일별 자전거 대여 기록 
 
 ## Train vs Test 성능 격차 (참고: 런던 프로젝트와의 대조)
 
-같은 저장소 계열의 [런던 프로젝트](../london/REPORT.md)(4.5절)에서
+같은 저장소 계열의 [런던 프로젝트](https://github.com/hannahyu-source/london-bike-share-demand-analysis/blob/main/REPORT.md)(4.5절)에서
 "XGBoost가 train 데이터를 완전히 암기(R²=1.000)했는데 test(다른 연도)에서는 오히려 가장 낮은
 성능을 보였다"는 결과가 나온 뒤, 같은 진단을 이 프로젝트(워싱턴)의 3개 베이스라인 모델에도
 적용해봤다([`scripts/14_train_vs_test_performance.py`](./scripts/14_train_vs_test_performance.py),

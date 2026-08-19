@@ -149,7 +149,7 @@ scoring=neg_root_mean_squared_error)를 수행했다. 튜닝은 학습 데이터
 
 ### 4.5 Train vs Test 성능 격차 (참고: 런던 프로젝트와의 대조)
 
-같은 계열의 [런던 프로젝트](../london/REPORT.md)(4.5절)에서
+같은 계열의 [런던 프로젝트](https://github.com/hannahyu-source/london-bike-share-demand-analysis/blob/main/REPORT.md)(4.5절)에서
 "XGBoost가 train 데이터를 완전히 암기(R²=1.000)했는데, 2016년(test, 다른 연도)에서는 세 모델 중
 가장 낮은 성능을 보였다"는 결과가 나왔다. 같은 진단을
 [`scripts/14_train_vs_test_performance.py`](./scripts/14_train_vs_test_performance.py)로 이
