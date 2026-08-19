@@ -180,3 +180,9 @@ python scripts/15_actual_vs_predicted_timeseries.py
 Fanaee-T, H. and Gama, J., "Event labeling combining ensemble detectors and background knowledge",
 Progress in Artificial Intelligence (2013), Springer Berlin Heidelberg.
 [UCI Machine Learning Repository — Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)
+
+## 라이선스
+
+이 저장소의 코드(스크립트·문서)는 [MIT License](./LICENSE)로 배포한다. `data/day.csv`(UCI Bike
+Sharing Dataset)는 별도의 [UCI 데이터셋 라이선스](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)를
+따르며, 이 저장소의 MIT 라이선스 대상에 포함되지 않는다.
