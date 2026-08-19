@@ -6,6 +6,8 @@
 [![scikit--learn](https://img.shields.io/badge/scikit--learn-1.9.0-f89939.svg)](https://scikit-learn.org/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-3.3.0-2e7d32.svg)](https://xgboost.readthedocs.io/)
 
+![Bike Share Demand Analysis](./assets/social_preview.png)
+
 UCI Bike Sharing Dataset(`day.csv`, 2011~2012년 일별 자전거 대여 기록 731건)으로 날씨·계절·시간 요인이
 자전거 대여량에 미치는 영향을 분석하고, 총 대여 건수(`cnt`)를 예측하는 회귀 모델을 만든 프로젝트다.
 
